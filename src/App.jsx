@@ -128,16 +128,16 @@ const App = () => {
                 className="inline-flex items-center gap-2 hover:text-sky-700 transition-colors"
               >
                 <FaSquareGithub size={15} className="text-sky-600 shrink-0" />
-                <span>Sourabh037</span>
+                <span>Sourabh</span>
               </a>
 
               {/* 5. Email */}
               <a
-                href="mailto:bhandarisourabh2003@gmail.com"
+                href="mailto:sourabh@gmail.com"
                 className="inline-flex items-center gap-2 hover:text-sky-700 transition-colors sm:col-span-2 print:col-span-2"
               >
                 <MdAttachEmail size={15} className="text-sky-600 shrink-0" />
-                <span>bhandarisourabh2003@gmail.com</span>
+                <span>sourabh@gmail.com</span>
               </a>
             </div>
           </div>

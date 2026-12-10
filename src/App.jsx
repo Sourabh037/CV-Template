@@ -206,14 +206,14 @@ const App = () => {
                   Working as a Frontend Developer Intern, assisting the team
                   with frontend development and website structuring tasks.
                   Completed two assignments involving a React-based License
-                  Management Dashboard and a WordPress website structure.
+                  Management System and a WordPress website structure.
                 </p>
 
                 {/* Project 1: Main Work */}
                 <div className="space-y-1.5 pt-2 border-t border-slate-200/80">
                   <div className="flex flex-wrap items-center justify-between gap-1">
                     <h4 className="text-[13px] font-bold uppercase tracking-wide text-slate-900">
-                      License Management Dashboard
+                      License Management System
                     </h4>
                     <span className="text-xs font-semibold text-sky-700">
                       React.js · Tailwind CSS 4 · JavaScript

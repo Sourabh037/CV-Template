@@ -88,19 +88,19 @@ const App = () => {
             <div className="grid grid-cols-1 sm:grid-cols-2 print:grid-cols-2 gap-x-6 gap-y-2 text-xs sm:text-[13px] font-medium text-slate-700 border-t sm:border-t-0 sm:border-l print:border-t-0 print:border-l border-slate-200 pt-3 sm:pt-0 sm:pl-6 print:pt-0 print:pl-6">
               {/* 1. Number */}
               <a
-                href="tel:+911234567890"
+                href="tel:+917836980550"
                 className="inline-flex items-center gap-2 hover:text-sky-700 transition-colors"
               >
                 <IoIosCall size={15} className="text-sky-600 shrink-0" />
-                <span>+91 12345 67890</span>
+                <span>+91 7836980550</span>
               </a>
 
               {/* 2. LinkedIn */}
               <a
-                href="https://linkedin.com/in/sourabh"
+                href="https://www.linkedin.com/in/sourabh-bhandari-b71b78299"
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 hover:text-sky-700 transition-colors"
+                className="inline-flex items-center gap-2 text-blue-600 underline hover:text-sky-700 transition-colors"
               >
                 <FaLinkedin size={15} className="text-sky-600 shrink-0" />
                 <span>LinkedIn</span>
@@ -108,10 +108,10 @@ const App = () => {
 
               {/* 3. Portfolio */}
               <a
-                href="https://your-portfolio-url.com"
+                href="portfolio-orcin-iota-bfsx2il3c4.vercel.app"
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 hover:text-sky-700 transition-colors"
+                className="inline-flex items-center gap-2 text-blue-600 underline hover:text-sky-700 transition-colors"
               >
                 <BsFillPersonVcardFill
                   size={14}
@@ -125,7 +125,7 @@ const App = () => {
                 href="https://github.com/Sourabh037"
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 hover:text-sky-700 transition-colors"
+                className="inline-flex items-center gap-2 text-blue-600 underline hover:text-sky-700 transition-colors"
               >
                 <FaSquareGithub size={15} className="text-sky-600 shrink-0" />
                 <span>Sourabh</span>
@@ -133,11 +133,11 @@ const App = () => {
 
               {/* 5. Email */}
               <a
-                href="mailto:sourabh@gmail.com"
-                className="inline-flex items-center gap-2 hover:text-sky-700 transition-colors sm:col-span-2 print:col-span-2"
+                href="bhandarisourabh2003@gmail.com"
+                className="inline-flex items-center gap-2 text-blue-600 underline hover:text-sky-700 transition-colors sm:col-span-2 print:col-span-2"
               >
                 <MdAttachEmail size={15} className="text-sky-600 shrink-0" />
-                <span>sourabh@gmail.com</span>
+                <span>bhandarisourabh2003@gmail.com</span>
               </a>
             </div>
           </div>
@@ -193,7 +193,7 @@ const App = () => {
                       Frontend Developer Intern
                     </h3>
                     <p className="text-[13px] font-semibold text-sky-700 mt-0.5">
-                      XYZ Company
+                      NICHEVISION TECHNOLOGIES SOLUTIONS
                     </p>
                   </div>
                   <span className="rounded-md bg-white px-2.5 py-0.5 text-xs font-semibold text-slate-600 ring-1 ring-slate-200">

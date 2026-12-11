@@ -108,7 +108,7 @@ const App = () => {
 
               {/* 3. Portfolio */}
               <a
-                href="portfolio-full-stack-c494.vercel.app"
+                href="https://portfolio-git-main-full-stack-c494.vercel.app/"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 text-blue-600 underline hover:text-sky-700 transition-colors"

@@ -108,7 +108,7 @@ const App = () => {
 
               {/* 3. Portfolio */}
               <a
-                href="https://portfolio-git-main-full-stack-c494.vercel.app/"
+                href="https://portfolio-orcin-iota-bfsx2il3c4.vercel.app/"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 text-blue-600 underline hover:text-sky-700 transition-colors"
@@ -133,7 +133,7 @@ const App = () => {
 
               {/* 5. Email */}
               <a
-                href="bhandarisourabh2003@gmail.com"
+                href="mailto:bhandarisourabh2003@gmail.com"
                 className="inline-flex items-center gap-2 text-blue-600 underline hover:text-sky-700 transition-colors sm:col-span-2 print:col-span-2"
               >
                 <MdAttachEmail size={15} className="text-sky-600 shrink-0" />
